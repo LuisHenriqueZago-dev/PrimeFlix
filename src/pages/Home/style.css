@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #0f1014;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.lista-filmes{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(280px, 1fr));
+    gap: 24px;
+    margin: 30px auto;
+}
+
+
+.lista-filmes article{
+    display: flex;
+    flex-direction: column;
+    background-color: #202126;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+    transition: all 0.2s ease-in-out;
+    padding: 15px;
+}
+
+.lista-filmes article:hover{
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.titulo-home{
+    font-size: 30px;
+    font-weight: bold;
+    color: #ffffff;
+    text-align: left !important;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.lista-filmes article .titulo{
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffffff;
+    padding: 16px 16px 8px 16px;
+    text-align: left;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+.lista-filmes img{
+    width: 100%;
+    aspect-ratio: 2/3;
+    object-fit: cover;
+    display: block;
+}
+
+.botao{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    background-color: #4856d6;
+    color: #ffffff;
+    padding: 12px;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 0 0 12px 12px;
+    transition: background-color 0.2s;
+    margin-top: auto;
+}
+
+.botao:hover{
+    background-color: #4449c4;
+}
+
+.loading{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 14px;
+}
+
+
+@media (max-width: 600px) {
+    .lista-filmes{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 14px;
+        padding: 0 16px;
+    }
+
+    .filme-card img,
+    .lista-filme img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 2 / 3;
+        object-fit: cover;
+    }
+}
+
